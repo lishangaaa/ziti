@@ -3,23 +3,9 @@
   "name": "LXGW ZhenKai Slab GB",
   "previewText": "霞鹜臻楷 Slab GB 屏幕阅读版",
   "main": {
-    "ABCGintoNord-ExtraBold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-Bold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-BoldItalic": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-ExtraBold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-ExtraBoldItalic": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-Medium": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-MediumItalic": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
     "ggsans-Normal": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-NormalItalic": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-Semibold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "ggsans-SemiboldItalic": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "NotoSans-Bold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "NotoSans-ExtraBold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "NotoSans-Medium": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
+    "ggsans-Bold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
     "NotoSans-Normal": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "NotoSans-NormalItalic": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "NotoSans-Semibold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf",
-    "SourceCodePro-Semibold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf"
+    "NotoSans-Bold": "https://cdn.jsdelivr.net/gh/lishangaaa/ziti@main/LXGWZhenKaiSlabGB-Regular.ttf"
   }
 }
